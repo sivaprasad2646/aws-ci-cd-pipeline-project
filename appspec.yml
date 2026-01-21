@@ -1,0 +1,16 @@
+version: 0.0
+os: linux
+
+files:
+  - source: /
+    destination: /var/www/html
+    overwrite: true
+
+hooks:
+  BeforeInstall:
+    - location: scripts/install.sh   
+      runas: root
+
+  ApplicationStart:
+    - location: scripts/start.sh
+      runas: root
