@@ -72,7 +72,7 @@ gh repo clone sivaprasad2646/aws-ci-cd-pipeline-project
 cd aws-ci-cd-pipeline-project```
 
 ---
-🛠️ Configuration Files
+## 🛠️ Configuration Files
 
 buildspec.yml → Defines the build steps for AWS CodeBuild
 
@@ -80,18 +80,18 @@ appspec.yml → Defines the deployment lifecycle for AWS CodeDeploy
 
 scripts/*.sh → Controls install, start, and stop actions on EC2
 
-✅ Script Permissions
+## ✅ Script Permissions
 
 Before running the deployment, make sure scripts have execute permission:
 
 chmod +x scripts/*.sh
 
-📖 Documentation
+## 📖 Documentation
 
 A detailed step-by-step project implementation guide is available here:
 👉 https://docs.google.com/document/d/1_-W5enqrRhknmQhKY61PHVK_GClOZZB1/edit
 
-📸 Screenshots
+## 📸 Screenshots
 
 All screenshots related to:
 
@@ -105,7 +105,7 @@ are available inside the project folder:
 
 images/
 
-🎥 Demo Video
+## 🎥 Demo Video
 
 Watch the complete project execution here:
 👉 https://drive.google.com/file/d/11kCJh6R2HxLJ8gGAUveTDmNCHuPdwSsY/view
@@ -124,7 +124,7 @@ IAM role usage and permission handling
 
 End-to-end deployment on EC2
 
-👨‍💻 Author
+## 👨‍💻 Author
 
 Siva Prasad Reddy
 DevOps & Cloud Enthusiast
