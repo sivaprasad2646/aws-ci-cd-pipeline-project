@@ -69,8 +69,9 @@ Make sure you have:
 
 ```bash
 gh repo clone sivaprasad2646/aws-ci-cd-pipeline-project
-cd aws-ci-cd-pipeline-project
+cd aws-ci-cd-pipeline-project```
 
+---
 🛠️ Configuration Files
 
 buildspec.yml → Defines the build steps for AWS CodeBuild
