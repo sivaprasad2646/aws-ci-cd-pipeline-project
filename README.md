@@ -71,40 +71,60 @@ Make sure you have:
 gh repo clone sivaprasad2646/aws-ci-cd-pipeline-project
 cd aws-ci-cd-pipeline-project
 
-**configuration_files**:
-  - file: buildspec.yml
-    description: Defines the build steps for AWS CodeBuild
-  - file: appspec.yml
-    description: Defines the deployment lifecycle for AWS CodeDeploy
-  - file: scripts/*.sh
-    description: Controls install, start, and stop actions on EC2
+🛠️ Configuration Files
 
-**script_permissions**:
-  description: Ensure scripts have execute permissions
-  command: chmod +x scripts/*.sh
+buildspec.yml → Defines the build steps for AWS CodeBuild
 
-**documentation**:
-  title: Full Step-by-Step Documentation
-  description: Detailed project implementation guide
-  link: https://docs.google.com/document/d/1_-W5enqrRhknmQhKY61PHVK_GClOZZB1/edit
+appspec.yml → Defines the deployment lifecycle for AWS CodeDeploy
 
-**screenshots**:
-  description: All screenshots (pipeline success, deployment success, application output)
-  folder: images/
+scripts/*.sh → Controls install, start, and stop actions on EC2
 
-**demo_video**:
-  description: Watch the full execution here
-  link: https://drive.google.com/file/d/11kCJh6R2HxLJ8gGAUveTDmNCHuPdwSsY/view
+✅ Script Permissions
 
-**project_demonstrates**:
-  - Real-world CI/CD workflow
-  - Hands-on experience with AWS CodeBuild & CodeDeploy
-  - Understanding of buildspec.yml and appspec.yml
-  - Deployment automation using shell scripts
-  - IAM role usage and permission handling
-  - End-to-end deployment on EC2
+Before running the deployment, make sure scripts have execute permission:
 
-**author**:
-  name: Siva Prasad Reddy
-  role: DevOps & Cloud Enthusiast
-  github: https://github.com/sivaprasad2646
+chmod +x scripts/*.sh
+
+📖 Documentation
+
+A detailed step-by-step project implementation guide is available here:
+👉 https://docs.google.com/document/d/1_-W5enqrRhknmQhKY61PHVK_GClOZZB1/edit
+
+📸 Screenshots
+
+All screenshots related to:
+
+Pipeline success
+
+Deployment success
+
+Application output
+
+are available inside the project folder:
+
+images/
+
+🎥 Demo Video
+
+Watch the complete project execution here:
+👉 https://drive.google.com/file/d/11kCJh6R2HxLJ8gGAUveTDmNCHuPdwSsY/view
+
+🎯 What This Project Demonstrates
+
+Real-world CI/CD workflow
+
+Hands-on experience with AWS CodeBuild & CodeDeploy
+
+Strong understanding of buildspec.yml and appspec.yml
+
+Deployment automation using shell scripts
+
+IAM role usage and permission handling
+
+End-to-end deployment on EC2
+
+👨‍💻 Author
+
+Siva Prasad Reddy
+DevOps & Cloud Enthusiast
+GitHub: https://github.com/sivaprasad2646
